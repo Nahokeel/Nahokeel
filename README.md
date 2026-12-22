@@ -13,7 +13,7 @@
 
 ### About Me
 
-I am a fourth-year Computer Science student, specializing in Data Science, at the **University of Santo Tomas**. I am seeking a **SOC Analyst or Security Analyst internship**.
+I am a fourth-year Computer Science student, specializing in Data Science, at the **University of Santo Tomas**. I am seeking an **IT or Cybersecurity internship**.
 
 My main interest is digital forensics and incident response: examining computers, memory, and network traffic to determine how an attack happened. I also practice threat intelligence, threat hunting, and malware analysis.
 
